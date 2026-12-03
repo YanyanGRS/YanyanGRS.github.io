@@ -121,7 +121,7 @@ Welcome opportunities for academic exchange and collaboration in SAR remote sens
 * Session Co-chair, IEEE AP-GARSS 2026
 * Session Chair, IEEE IGARSS 2025
 * Session Co-chair, EUSAR 2024
-* Invited reviewer for IEEE TGRS/IEEE TAES/IEEE JSTARS/IEEE GRSL/IEEE TRS/IEEE TIP/ISPRS Journal of Photogrammetry and Remote Sensing/Communications Earth & Environment/IEEE Access/IEEE Sensors Journal/Remote Sensing/Remote Sensing Letters/IEE Electronics Letters...
+* Invited reviewer for IEEE TGRS/IEEE TAES/IEEE JSTARS/IEEE GRSL/IEEE TRS/IEEE TIP/ISPRS Journal of Photogrammetry and Remote Sensing/Communications Earth & Environment/IEEE Access/IEEE Sensors Journal/Remote Sensing/Remote Sensing Letters/Progress in Electromagnetics Research (PIER)/IEE Electronics Letters...
 
 ---
 
