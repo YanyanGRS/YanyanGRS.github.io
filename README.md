@@ -8,11 +8,11 @@ Welcome opportunities for academic exchange and collaboration in SAR remote sens
 ---
 
 ## 🎓 Education & Experience
-* The University of Tokyo, Tokyo, Japan (JSPS PostDoc, FY2025), 2025-Present
-* ETH Zurich, Zurich, Switzerland (PostDoc), 2023-2025
-* National Key Laboratory of Microwave Imaging, AIRCAS, Beijing, China, 2022-2023
-* University of Chinese Academy of Sciences & AIRCAS, Beijing, China (Ph.D.), 2017-2022
-* Hunan University, Changsha, China (Bachelor), 2013-2017
+* The University of Tokyo, Tokyo, Japan, 2025-Present (JSPS PostDoc, FY2025)
+* ETH Zurich, Zurich, Switzerland, 2023-2025 (PostDoc)
+* National Key Laboratory of Microwave Imaging, AIRCAS, Beijing, China, 2022-2023 (Senior Scientist)
+* University of Chinese Academy of Sciences & AIRCAS, Beijing, China, 2017-2022 (Ph.D.)
+* Hunan University, Changsha, China, 2013-2017 (Bachelor)
 
 ---
 
