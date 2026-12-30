@@ -75,7 +75,7 @@ Welcome opportunities for academic exchange and collaboration in SAR remote sens
 ---
 
 ## 📚 Conferences Attended
-* PolSAR Workshop 2027 (JAXA EORC & IEEE GRSS All Japan Joint Chapter) <br>
+* PolSAR Workshop 2027 (JAXA EORC & IEEE GRSS All Japan Joint Chapter), 2027-01-19 <br>
 [Very-Long-Baseline MIMO-SAR: System Design and HRWS Imaging](#)
 * The Joint PI Meeting of JAXA Earth Observation Missions FY2026 <br>
 [Azimuth Fractional Ambiguity Suppression for Spaceborne HRWS-SAR](#)
